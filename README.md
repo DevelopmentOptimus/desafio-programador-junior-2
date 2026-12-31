@@ -4,7 +4,7 @@ Gracias por postular al puesto de **Programador Junior**.
 
 El objetivo es conocer cómo trabaja con los fundamentos: base de datos, API, validación, Git y documentación. Desarrolle los tickets en el orden indicado.
 
-**Plazo: desde que reciba el correo hasta el lunes 11 de enero de 2027 a las 9:00 a. m. (hora de Lima).** Lo que se suba después no se considera.
+**Plazo: desde que reciba el correo hasta el lunes 4 de enero de 2027 a las 9:00 a. m. (hora de Lima).** Lo que se suba después no se considera.
 
 ## Contexto
 
